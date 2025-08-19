@@ -1,0 +1,49 @@
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabby Tamer Settings</title>
+    <style>
+        body { font-family: sans-serif; max-width: 600px; margin: 2em auto; line-height: 1.6; }
+        h1, h2 { border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+        textarea { width: 100%; min-height: 150px; font-family: monospace; font-size: 14px; padding: 5px; box-sizing: border-box; }
+        button { padding: 10px 15px; font-size: 16px; cursor: pointer; }
+        .status { color: green; font-weight: bold; opacity: 0; transition: opacity 0.5s; }
+        .instructions { background-color: #f0f0f0; padding: 1em; border-left: 4px solid #007bff; margin-top: 2em; }
+        .instructions ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Tabby Tamer Settings</h1>
+
+    <section>
+        <h2>Domain Exclusions</h2>
+        <p>Enter one domain per line to exclude from merging (e.g., <code>youtube.com</code>).</p>
+        <textarea id="domain-list"></textarea>
+    </section>
+
+    <section>
+        <h2>Title Substring Exclusions</h2>
+        <p>Enter one substring per line. Tabs whose titles contain any of these substrings (case-insensitive) will be excluded (e.g., <code>[Meeting]</code>).</p>
+        <textarea id="title-list"></textarea>
+    </section>
+
+    <button id="save-button">Save Settings</button>
+    <p id="status" class="status">Settings Saved!</p>
+
+    <div class="instructions">
+        <h3>Change Hotkeys</h3>
+        <p>To change the hotkeys, navigate to <strong>about:addons</strong>, click the gear icon (⚙️), select "Manage Extension Shortcuts", and find "Tabby Tamer". The defaults are:</p>
+        <ul>
+            <li><strong>Alt+W</strong>: Merge all tabs to the current window</li>
+            <li><strong>Alt+Q</strong>: Toggle pin for the current tab</li>
+        </ul>
+    </div>
+
+    <script src="options.js"></script>
+</body>
+</html>
+
+  
